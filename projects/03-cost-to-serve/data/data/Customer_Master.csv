@@ -1,0 +1,151 @@
+CustomerID,CustomerName,Channel,Region,DeliveryZone
+CUS-101,Rivergate Cafes,Independent,East,C
+CUS-102,Northfield Grocers,Grocery,East,A
+CUS-103,Baypoint Delis,Independent,West,B
+CUS-104,Summit Hospitality,Foodservice,West,B
+CUS-105,Crestline Markets,Grocery,Central,A
+CUS-106,Moonstone Supermarket,Grocery,Central,C
+CUS-107,Copperfield Provisions,Online,East,A
+CUS-108,Highland Kitchen,Independent,West,B
+CUS-109,Valleyview Coffee House,Independent,East,C
+CUS-110,Driftwood Catering,Foodservice,West,C
+CUS-111,Highland Deli,Independent,East,A
+CUS-112,Lakeshore Food Services,Foodservice,East,A
+CUS-113,Cedarview Supermarket,Grocery,West,B
+CUS-114,Willowdale Lunch Co,Online,Central,B
+CUS-115,Wrenfield Hotels,Foodservice,Central,C
+CUS-116,Harbour Kitchen,Independent,Central,B
+CUS-117,Copperfield Juice Bar,Online,Central,A
+CUS-118,Ashford Snack Bar,Online,East,A
+CUS-119,Rosewood Diner,Independent,West,C
+CUS-120,Saltmarsh Bakehouse,Independent,Central,B
+CUS-121,Northgate Dining Group,Foodservice,Central,A
+CUS-122,Wildflower Dining Group,Foodservice,West,A
+CUS-123,Eastview Pantry,Online,East,A
+CUS-124,Linden Kitchen,Independent,East,C
+CUS-125,Hawthorn Food Services,Foodservice,West,A
+CUS-126,Greystone Cafe,Independent,East,B
+CUS-127,Kestrel Deli,Independent,Central,C
+CUS-128,Bramble Bistro,Independent,Central,A
+CUS-129,Orchard Banquets,Foodservice,Central,C
+CUS-130,Tamarack Catering,Foodservice,East,B
+CUS-131,Willowdale Coffee House,Independent,East,C
+CUS-132,Sunridge Grocers,Grocery,East,B
+CUS-133,Hawthorn Grocers,Grocery,Central,A
+CUS-134,Wrenfield Supermarket,Grocery,East,B
+CUS-135,Kestrel Markets,Grocery,East,B
+CUS-136,Evergreen Eatery,Independent,East,B
+CUS-137,Stonebridge Pantry,Online,East,B
+CUS-138,Evergreen Banquets,Foodservice,West,A
+CUS-139,Moonstone Office Kitchen,Online,East,A
+CUS-140,Larkspur Bakehouse,Independent,Central,B
+CUS-141,Marigold Bakehouse,Independent,East,C
+CUS-142,Goldfield Diner,Independent,East,B
+CUS-143,Stonebridge Bakehouse,Independent,East,A
+CUS-144,Valleyview Catering,Foodservice,Central,B
+CUS-145,Northgate Eatery,Independent,West,B
+CUS-146,Timberline Grocers,Grocery,Central,B
+CUS-147,Cedarview Juice Bar,Online,Central,B
+CUS-148,Ashford Banquets,Foodservice,Central,B
+CUS-149,Cedarview Banquets,Foodservice,East,B
+CUS-150,Cedarview Snack Bar,Online,East,B
+CUS-151,Hawthorn Eatery,Independent,Central,A
+CUS-152,Westbrook Diner,Independent,Central,A
+CUS-153,Timberline Banquets,Foodservice,West,C
+CUS-154,Oakridge Banquets,Foodservice,East,A
+CUS-155,Copperfield Supermarket,Grocery,East,B
+CUS-156,Juniper Food Services,Foodservice,West,B
+CUS-157,Riverside Bakehouse,Independent,Central,A
+CUS-158,Brightwater Grocers,Grocery,West,A
+CUS-159,Redwood Coffee House,Independent,East,B
+CUS-160,Meadowbank Catering,Foodservice,West,B
+CUS-161,Pebblebrook Markets,Grocery,West,B
+CUS-162,Elmwood Snack Bar,Online,Central,C
+CUS-163,Glenhaven Hotels,Foodservice,East,B
+CUS-164,Upland Kitchen,Independent,West,A
+CUS-165,Hawthorn Diner,Independent,East,A
+CUS-166,Kestrel Food Mart,Grocery,Central,B
+CUS-167,Elmwood Kitchen,Independent,West,A
+CUS-168,Cedarview Lunch Co,Online,West,B
+CUS-169,Ironwood Bakehouse,Independent,East,A
+CUS-170,Westbrook Hospitality,Foodservice,East,A
+CUS-171,Redwood Hospitality,Foodservice,Central,C
+CUS-172,Orchard Kitchen,Independent,West,B
+CUS-173,Southport Pantry,Online,West,A
+CUS-174,Northwind Bistro,Independent,East,C
+CUS-175,Driftwood Cafe,Independent,Central,A
+CUS-176,Granite Pantry,Online,East,A
+CUS-177,Wrenfield Fresh Market,Grocery,West,A
+CUS-178,Bluewater Office Kitchen,Online,Central,C
+CUS-179,Pebblebrook Diner,Independent,East,B
+CUS-180,Southport Eatery,Independent,Central,A
+CUS-181,Copperfield Diner,Independent,Central,C
+CUS-182,Pebblebrook Grocers,Grocery,Central,A
+CUS-183,Millbrook Snack Bar,Online,West,A
+CUS-184,Lantern Foods,Grocery,East,A
+CUS-185,Pinecrest Bistro,Independent,East,B
+CUS-186,Thornbury Deli,Independent,East,C
+CUS-187,Moonstone Bistro,Independent,Central,A
+CUS-188,Pinecrest Fresh Market,Grocery,Central,A
+CUS-189,Evergreen Hotels,Foodservice,West,A
+CUS-190,Tamarack Bistro,Independent,East,A
+CUS-191,Pebblebrook Foods,Grocery,West,A
+CUS-192,Clearwater Hospitality,Foodservice,East,B
+CUS-193,Goldfield Food Mart,Grocery,Central,B
+CUS-194,Riverside Cafe,Independent,Central,C
+CUS-195,Willowdale Grocers,Grocery,West,A
+CUS-196,Orchard Deli,Independent,East,B
+CUS-197,Millbrook Coffee House,Independent,East,A
+CUS-198,Marigold Juice Bar,Online,Central,A
+CUS-199,Clearwater Food Services,Foodservice,Central,C
+CUS-200,Evergreen Hospitality,Foodservice,West,A
+CUS-201,Sunridge Catering,Foodservice,Central,B
+CUS-202,Cedarview Food Services,Foodservice,Central,C
+CUS-203,Sterling Pantry,Online,Central,A
+CUS-204,Oakridge Food Mart,Grocery,West,A
+CUS-205,Marigold Hospitality,Foodservice,East,C
+CUS-206,Brightwater Office Kitchen,Online,East,B
+CUS-207,Northwind Juice Bar,Online,West,B
+CUS-208,Valleyview Diner,Independent,East,B
+CUS-209,Brightwater Eatery,Independent,East,C
+CUS-210,Lakeshore Eatery,Independent,East,C
+CUS-211,Lantern Coffee House,Independent,Central,A
+CUS-212,Marigold Eatery,Independent,West,A
+CUS-213,Hillcrest Pantry,Online,West,A
+CUS-214,Alder Eatery,Independent,East,A
+CUS-215,Southport Hotels,Foodservice,East,C
+CUS-216,Lantern Grocers,Grocery,West,B
+CUS-217,Glenhaven Bakehouse,Independent,Central,B
+CUS-218,Lakeshore Pantry,Online,East,A
+CUS-219,Fairview Diner,Independent,West,A
+CUS-220,Harbour Markets,Grocery,East,B
+CUS-221,Clearwater Grocers,Grocery,West,C
+CUS-222,Tamarack Diner,Independent,Central,B
+CUS-223,Juniper Snack Bar,Online,Central,B
+CUS-224,Upland Food Mart,Grocery,East,C
+CUS-225,Pebblebrook Deli,Independent,West,C
+CUS-226,Timberline Bistro,Independent,East,A
+CUS-227,Millbrook Kitchen,Independent,Central,C
+CUS-228,Sterling Dining Group,Foodservice,West,C
+CUS-229,Copperfield Banquets,Foodservice,East,A
+CUS-230,Moonstone Hotels,Foodservice,Central,A
+CUS-231,Granite Food Services,Foodservice,West,A
+CUS-232,Northgate Deli,Independent,East,C
+CUS-233,Hillcrest Office Kitchen,Online,East,A
+CUS-234,Redwood Supermarket,Grocery,East,C
+CUS-235,Westbrook Kitchen,Independent,East,C
+CUS-236,Glenhaven Fresh Market,Grocery,West,B
+CUS-237,Cedarview Hotels,Foodservice,West,B
+CUS-238,Parkside Banquets,Foodservice,East,A
+CUS-239,Valleyview Markets,Grocery,West,A
+CUS-240,Rosewood Banquets,Foodservice,Central,A
+CUS-241,Goldfield Banquets,Foodservice,East,A
+CUS-242,Eastview Fresh Market,Grocery,Central,B
+CUS-243,Parkside Catering,Foodservice,Central,C
+CUS-244,Westbrook Catering,Foodservice,East,A
+CUS-245,Pebblebrook Dining Group,Foodservice,West,A
+CUS-246,Orchard Provisions,Online,West,B
+CUS-247,Sterling Office Kitchen,Online,West,C
+CUS-248,Fairview Fresh Market,Grocery,Central,B
+CUS-249,Clearwater Cafe,Independent,East,B
+CUS-250,Hillcrest Hospitality,Foodservice,Central,B

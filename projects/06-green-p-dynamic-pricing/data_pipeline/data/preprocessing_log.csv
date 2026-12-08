@@ -1,0 +1,15 @@
+,value
+01_raw_readings,692962.0
+02_after_dedup,690889.0
+03_negative_set_missing,335.0
+04_over_capacity_clipped,422.0
+05_over_capacity_set_missing,965.0
+06_grid_rows,701760.0
+07_missing_before_fill,12171.0
+08_stuck_set_missing,82.0
+09_imputed_short_gaps,11116.0
+10_still_missing_dropped,1137.0
+11_rows_matching_truth_pct,98.64
+12_imputed_MAE_pct_points,1.38
+13_coverage_of_truth_pct,99.84
+14_model_ready_rows,700623.0

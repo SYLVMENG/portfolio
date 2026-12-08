@@ -1,0 +1,8 @@
+model,MAE,RMSE,bias,MAE_busy,bias_busy,busy_precision,busy_recall,busy_F1
+Seasonal naive (lag 7d),0.0769,0.1255,0.0032,0.0685,-0.0451,0.7662,0.8021,0.7838
+4-wk same-slot mean,0.0658,0.1067,0.0008,0.0651,-0.0506,0.794,0.7872,0.7906
+Lot x weekday x slot profile,0.0672,0.1013,-0.0215,0.1144,-0.1104,0.8567,0.5424,0.6642
+Random Forest (100k-row sample),0.0579,0.0838,-0.003,0.0677,-0.0583,0.8714,0.8118,0.8406
+Gradient boosting (squared error),0.0552,0.0801,-0.0072,0.0711,-0.063,0.886,0.7885,0.8344
+"Gradient boosting (absolute error), train only",0.0529,0.0801,-0.0067,0.0556,-0.041,0.8664,0.8384,0.8522
+"FINAL: gradient boosting (absolute error), train+valid",0.0532,0.0804,-0.0071,0.0557,-0.0406,0.8657,0.8408,0.8531

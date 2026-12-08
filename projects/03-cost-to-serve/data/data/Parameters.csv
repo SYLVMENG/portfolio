@@ -1,0 +1,8 @@
+Parameter,Value,Unit,Note
+CustomersRequired,150,count,
+ChannelsRequired,4,count,
+RegionsRequired,3,count,
+SourceFilesRequired,4,count,you are given three
+LayoutsRequired,2,count,
+MonthsSpanned,12,months,
+FactRowsMinimum,12000,rows,one per order

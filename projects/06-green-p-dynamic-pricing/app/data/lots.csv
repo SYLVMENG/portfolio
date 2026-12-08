@@ -1,0 +1,31 @@
+lot_id,address,lat,lng,carpark_type,capacity,rate_half_hour,day_max_text,lot_type,dist_core_km,nearest_hub,dist_hub_km,dist_rogers_km,dist_scotiabank_km
+TOR0106,15 Denison Avenue,43.6484,-79.4003,surface,120,2.0,NO MAXIMUM,commuter,1.4974,Queen West,0.314,1.1739,1.7917
+TOR0125,323 Richmond Street East,43.6534,-79.3686,garage,258,2.5,$18.00,commuter,1.1768,St Lawrence Market,0.5744,2.1402,1.3869
+TOR0150,40 Larch Street,43.653,-79.397,garage,357,2.0,$8.00,commuter,1.3205,Kensington-Chinatown,0.3283,1.4237,1.7846
+TOR0026,37 Queen Street East,43.6527,-79.3772,garage,620,3.5,$7.00,commuter,0.573,St Lawrence Market,0.6345,1.594,1.0347
+TOR0286,51 Dockside Dr. ,43.6438,-79.3659,garage,307,2.0,$16.00,commuter,1.3846,St Lawrence Market,0.712,1.9126,1.0653
+TOR0300,185 Queens Quay East,43.6443,-79.3663,surface,83,2.0,$14.00,commuter,1.3336,St Lawrence Market,0.6476,1.8908,1.0377
+TOR0034,20 Dundas Square,43.656,-79.3799,garage,253,3.0,$22.00,commuter,0.8245,St Lawrence Market,1.0531,1.7937,1.392
+TOR0036,110 Queen Street West (Nathan Phillips Square Garage) - reduced parking - Sept. to Dec.,43.6517,-79.3837,garage,2027,3.5,$20.00,commuter,0.3699,St Lawrence Market,1.0289,1.2333,0.9836
+TOR0043,2 Church Street (St. Lawrence Garage),43.6464,-79.3731,garage,2008,2.5,$15.00,commuter,0.7388,St Lawrence Market,0.2776,1.4288,0.5853
+TOR0052,40 York Street,43.6455,-79.3827,garage,312,4.0,$25.00,commuter,0.3614,St Lawrence Market,0.9617,0.7072,0.3691
+TOR0139,6 Sherwood Avenue,43.7138,-79.3992,surface,46,2.0,$12.00,mixed,7.3692,Yonge-Eglinton,0.8189,8.0837,7.9773
+TOR0161,30 St. Clair Avenue West,43.688,-79.3955,garage,173,2.0,$20.00,mixed,4.5088,Yorkville,1.9213,5.2054,5.1211
+TOR0168,146 Harrison Street,43.6504,-79.4244,surface,79,1.5,$8.00,mixed,3.4412,Little Italy,0.97,2.9899,3.7256
+TOR0200,1167 Eastern Avenue,43.666,-79.313,surface,66,1.0,$4.00,mixed,5.8477,The Beaches,1.3102,6.7235,5.8727
+TOR0404,95 Beecroft Road,43.7636,-79.4141,garage,387,2.0,$13.00,mixed,13.0376,Yonge-Eglinton,6.4797,13.7311,13.6462
+TOR0500,7 Jackson Avenue,43.6483,-79.509,surface,40,1.0,NO MAXIMUM,mixed,10.2456,Bloor West Village,2.2635,9.6574,10.469
+TOR0502,342 Prince Edward Drive N.,43.6489,-79.5055,surface,43,1.0,NO MAXIMUM,mixed,9.9633,Bloor West Village,1.9778,9.381,10.1904
+TOR0504,9 Willingdon Blvd.,43.6482,-79.5102,surface,116,1.0,NO MAXIMUM,mixed,10.3392,Bloor West Village,2.358,9.7493,10.5616
+TOR0512,3220 Bloor Street West,43.646,-79.5181,surface,69,1.5,NO MAXIMUM,mixed,10.9764,Bloor West Village,3.0161,10.3657,11.1852
+TOR0668,2700 Eglinton Avenue West,43.6902,-79.4779,surface,109,2.0,,mixed,9.0105,Bloor West Village,4.4772,8.9524,9.4946
+TOR0143,265 Willard Avenue,43.6504,-79.4818,surface,88,1.5,NO MAXIMUM,retail_leisure,8.0538,Bloor West Village,0.0784,7.5,8.2969
+TOR0171,730 Mt. Pleasant Road,43.7067,-79.3898,garage,53,2.0,$12.00,retail_leisure,6.4819,Yonge-Eglinton,0.7122,7.2613,7.0797
+TOR0178,650 Mt. Pleasant Road,43.7048,-79.389,garage,68,1.5,$10.00,retail_leisure,6.2612,Yonge-Eglinton,0.7963,7.0457,6.8581
+TOR0233,44 Parliament Street,43.6504,-79.3624,surface,120,2.5,$18.00,retail_leisure,1.5602,Distillery,0.229,2.3868,1.542
+TOR0267,70 Distillery Lane,43.6501,-79.3575,garage,103,2.25,,retail_leisure,1.951,Distillery,0.1677,2.7415,1.8851
+TOR0269,1010 Yonge St.,43.6759,-79.3894,surface,48,1.5,$12.00,retail_leisure,3.0925,Yorkville,0.6506,3.8409,3.702
+TOR0048,85 Lee Avenue,43.6705,-79.298,surface,68,1.5,$8.00,retail_leisure,7.1578,The Beaches,0.2845,8.0347,7.183
+TOR0053,803 Richmond Street West,43.6445,-79.4108,surface,49,2.0,NO MAXIMUM,retail_leisure,2.3848,Queen West,0.6367,1.7554,2.5516
+TOR0653,17 Riverview Gardens,43.6491,-79.4864,surface,113,1.0,$7.00,retail_leisure,8.4239,Bloor West Village,0.4451,7.8518,8.6559
+TOR0087,14 Arundel Avenue,43.6785,-79.3512,surface,83,1.5,NO DAY MAXIMUM,retail_leisure,4.118,Danforth,0.1254,5.139,4.4874

@@ -1,0 +1,5 @@
+event_id,customer_code,event_date,event_type,minutes
+SVC-5501,CUS-101,Jan 09 2026,credit query,35
+SVC-5502,CUS-104,Jan 16 2026,delivery dispute,55
+SVC-5503,CUS-104,Jan 23 2026,order amendment,40
+SVC-5504,CUS-103,Feb 02 2026,credit query,20

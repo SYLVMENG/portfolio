@@ -1,0 +1,10 @@
+# Pinned so model.joblib loads on another laptop (scikit-learn version must match).
+# Tested on Python 3.14 (Windows 11).
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+pyarrow==26.0.1
+scikit-learn==1.9.1
+pydeck==0.9.3
+altair==6.3.0
+joblib==1.6.0

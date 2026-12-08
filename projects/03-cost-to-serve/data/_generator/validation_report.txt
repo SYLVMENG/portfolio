@@ -1,0 +1,92 @@
+=== SCALE ===
+Customers                  150 required    150  PASS
+Channels                     4 required      4  PASS
+Regions                      3 required      3  PASS
+Months spanned              12 required     12  PASS
+Fact rows (orders)       23996 required  12000  PASS
+Source files                 4 required      4  PASS
+Layouts                      4 required      2  PASS
+
+=== TOTALS ===
+Revenue     15.865
+GM           2.751
+Pick         0.494
+Delivery     1.272
+Service      0.119
+Returns      0.025
+Refund       0.108
+CTS          2.018
+Net          0.733 (CAD m)
+blended GM% 17.3%, CTS% 12.7%, net% 4.6%
+
+by channel:
+              n  GMpct  CTSpct  NetPct  loss      upd    dpw
+Channel                                                     
+Foodservice  40  0.195   0.142   0.058    10   85.245  2.654
+Grocery      30  0.138   0.072   0.058     2  251.682  2.692
+Independent  55  0.294   0.357  -0.075    37   23.556  1.885
+Online       25  0.251   0.145   0.090     4   48.505  0.923
+
+by zone:
+               n  loss  NetPct
+DeliveryZone                  
+A             62    16   0.079
+B             53    19   0.021
+C             35    18  -0.002
+
+=== DATA RULE ===
+unprofitable customers: 53 of 150 (35%)
+top-quartile GM% (>= 28.3%) but unprofitable: 17
+bottom-quartile GM% (<= 17.5%) but profitable: 29
+within +/-5% net margin of break-even: 33%
+Spearman rank corr GM% vs net margin%: -0.03   GM% vs CTS%: 0.65
+Pearson corr GM% vs net margin% (workbook Data Rule Check B11): -0.12
+best accuracy of ANY single GM% cut-off at predicting profitable: 66% (base rate 65%)
+best accuracy of ANY single GM$ cut-off: 73%
+largest single-customer loss: -12,230 CAD (CUS-106, revenue 371,624)
+
+=== STEP RATES / BREAK-EVEN ===
+customers whose drop profit crosses zero more than once (Goal Seek trap): 25
+unprofitable: median units/drop 22 vs median break-even 34
+unprofitable whose break-even <= one week's volume (fixable by consolidating): 43 of 53
+
+=== ACTIONS (Online 1 delivery/week, other channels 2) ===
+Action
+Keep              97
+Renegotiate       21
+Move to Online    24
+Let go             8
+Online service + returns cost per drop: 2.89 CAD
+
+=== SAMPLE CUSTOMERS ===
+CustomerID     Channel DeliveryZone  Orders  Revenue  GMpct  CTSpct  NetPct      Net  UnitsPerDrop  BE_first  BE_stable  Crossings
+   CUS-101 Independent            C     100  17467.5   0.40   0.531  -0.131 -2288.36        16.240        22         22          1
+   CUS-102     Grocery            A     127 296204.3   0.15   0.049   0.101 29914.53       342.989        48         48          1
+   CUS-103 Independent            B     101  51330.0   0.30   0.161   0.139  7151.08        61.264        32         32          1
+   CUS-104 Foodservice            B     123  95642.2   0.30   0.136   0.164 15653.75        88.355        29         29          1
+   CUS-105     Grocery            A     137 390207.9   0.20   0.045   0.155 60483.47       419.041        35         35          1
+
+multi-crossing examples:
+CustomerID     Channel DeliveryZone  Orders   Revenue  GMpct  CTSpct  NetPct      Net  UnitsPerDrop  BE_first  BE_stable  Crossings
+   CUS-107      Online            A      48  18885.62  0.255   0.165   0.090  1702.65        40.767        23         26          2
+   CUS-124 Independent            C     152  28462.11  0.375   0.445  -0.070 -1995.69        20.381        24         26          2
+   CUS-127 Independent            C     192  55856.72  0.167   0.326  -0.159 -8893.42        29.011        60        104          3
+   CUS-128 Independent            A     115  22031.85  0.318   0.329  -0.011  -235.10        23.925        23         26          2
+   CUS-129 Foodservice            C     122  78802.96  0.177   0.192  -0.015 -1194.47        85.218        78        118          2
+   CUS-130 Foodservice            B     366 253746.00  0.117   0.133  -0.016 -3980.59        81.806        78        127          2
+
+high-margin loss makers:
+CustomerID     Channel DeliveryZone  Orders  Revenue  GMpct  CTSpct  NetPct      Net  UnitsPerDrop  BE_first  BE_stable  Crossings
+   CUS-131 Independent            C     167 21711.43  0.308   0.668  -0.360 -7817.55        14.678        35         35          1
+   CUS-249 Independent            B     221 32791.87  0.299   0.495  -0.196 -6416.24        17.821        33         33          1
+   CUS-109 Independent            C     173 19913.34  0.353   0.663  -0.310 -6177.27        13.872        28         28          1
+   CUS-180 Independent            A     258 27302.60  0.294   0.480  -0.186 -5067.98        15.000        24         27          2
+   CUS-179 Independent            B     238 43578.22  0.298   0.383  -0.085 -3692.35        21.933        30         30          1
+
+low-margin winners:
+CustomerID Channel DeliveryZone  Orders   Revenue  GMpct  CTSpct  NetPct      Net  UnitsPerDrop  BE_first  BE_stable  Crossings
+   CUS-134 Grocery            B     312 559671.56  0.158   0.058   0.100 56021.14       260.603        47         47          1
+   CUS-204 Grocery            A     140 483958.11  0.141   0.040   0.101 49066.30       553.576        57         57          1
+   CUS-102 Grocery            A     127 296204.30  0.150   0.049   0.101 29914.53       342.989        48         48          1
+   CUS-133 Grocery            A     414 397465.00  0.152   0.086   0.066 26212.59       146.095        46         46          1
+   CUS-216 Grocery            B     155 272238.21  0.144   0.065   0.079 21396.60       272.833        58         58          1

@@ -1,48 +1,53 @@
 # Cost-to-serve customer profitability (team project)
 
-Two-person team project. A distributor judges customers by gross margin, but picking, delivery, returns and service calls cost very different amounts per customer. This model allocates those costs to every order, finds who is really profitable, and recommends what to do with each account.
+A fresh-food distributor with 150 customers, 4 channels, 3 regions and C$15.9M of revenue judges customers by gross margin. But picking, delivery, returns and service calls cost very different amounts per customer. This model allocates those costs to every order, finds who really makes money, and recommends what to do with each account.
+
+**Files:** [Excel model (.xlsm)](excel/CostToServe.xlsm) · [Power BI report (.pbix)](powerbi/CostToServe.pbix) · [presentation (PDF)](presentation/CostToServe_Presentation.pdf) · [data and generator](data)
+
+## Margin does not predict profit
+- 17 of the top-25% margin customers lose money; 29 of the bottom-25% make money.
+- Correlation between gross margin % and net margin %: **−0.12**.
+- 33% of customers sit within ±5% of break-even.
+- Delivery is **63%** of cost to serve, so the size of each delivery decides who is profitable.
 
 ## Data
-Synthetic data built to behave like real extracts: 150+ customers, 4 channels (including online), 3 regions, 12,000+ orders over 12 months, in four source files with different layouts (ISO dates, DD/MM/YYYY, "Mon DD YYYY", YYYYMMDD, mixed-case keys). Cost to serve was designed not to track gross margin, so some high-margin customers lose money and some low-margin ones don't.
+Synthetic but realistic extracts in four layouts and four date formats: 23,996 orders, 17,961 deliveries, 2,947 service calls and 1,156 returns over 12 months. `data/_generator/` holds the script that built them and the checks it passes.
 
-## Model design
-**1. Consolidation (Power Query).** One query per source fixes types, date formats and key casing, then the queries join on order and customer keys.
+| File | System | Layout | Date format |
+|---|---|---|---|
+| Orders.csv | ERP | CamelCase | YYYY-MM-DD |
+| Delivery_Events.csv | Transport | headers with spaces | DD/MM/YYYY |
+| Service_Events.csv | Call desk | lowercase_underscores | Mon DD YYYY |
+| Returns_Log.csv | Returns | UPPER_CASE | YYYYMMDD |
 
-**2. Cost allocation.** Each cost pool uses its own driver and a stepped rate card:
+## How the model works
+1. **Power Query** reads the four sources, fixes types and dates, looks up stepped rates and spreads each cost pool onto orders.
+2. **Cost drivers:**
 
-| Cost pool | Driver | Rate structure |
-|---|---|---|
-| Delivery | pallets (units ÷ 90, rounded up) by zone | steps by pallet band |
-| Picking | units per order | steps by unit band |
-| Service calls | minutes | per minute |
-| Returns | returned units | refund credited back |
+| Cost | Driver |
+|---|---|
+| Picking | per order, from the units band on the rate card |
+| Delivery | per drop by zone and pallet band, split across the drop's orders by share of units (5,017 drops carry 2–3 orders) |
+| Service calls | customer's minutes × 1.15, spread over that customer's orders |
+| Returns and refunds | assigned directly to the order through ORDER_REF |
 
-**3. Dimensional model.** `Fact_OrderCTS` has one row per order with revenue, gross margin, each cost component and net profit. Dimensions: customer, channel, region, product family and calendar. A `Customer_Summary` table rolls it up.
+3. **Fact table:** `Fact_OrderCTS`, one row per order, plus `Customer_Summary`.
+4. **Break-even with Goal Seek + VBA.** Profit per delivery = margin per unit × units − pick − delivery − calls and returns. Because rates step, profit can cross zero several times (one customer turns positive at 70 units, back to a loss at 91 when a second pallet is needed, positive again from 119). Goal Seek started at 1 unit stops at the wrong answer for 25 customers, so the macro starts from the last loss-making step. One button refreshes all data and solves all 150 customers.
+5. **Decision rule:** Keep if profitable today → Renegotiate if it breaks even with 2 deliveries a week → Move to Online if one online delivery a week is profitable → otherwise Let go.
+6. **Power BI:** star schema and three decision pages.
 
-**4. Break-even order size (VBA + Goal Seek).** Because rates step, profit per drop is not smooth, so plain Goal Seek can land on the wrong step. The macro starts Goal Seek from the last loss-making step point for each customer and checks the result.
-
-**5. Action rule.**
-- **Keep:** profitable at current order pattern.
-- **Renegotiate:** break-even size is reachable (no more than half of weekly volume per drop).
-- **Move to online:** a single weekly drop through the online channel would be profitable.
-- **Let go:** none of the above.
-
-## Results
-53 of 150 customers are unprofitable once refunds and step-rated costs are included.
-
+## Recommendation
 | Action | Customers |
 |---|---|
 | Keep | 97 |
-| Renegotiate | 18 |
-| Move to online | 24 |
-| Let go | 11 |
+| Renegotiate (minimum order = break-even) | 21 |
+| Move to Online | 24 |
+| Let go | 8 |
 
-## Checks
-I rebuilt the allocation and the break-even search in Python to check the Excel model: cost totals matched, and all 150 break-even sizes agree with a brute-force search.
+53 customers lose C$201K a year. Acting on them lifts profit from **C$733K to at least C$934K (+27%)**, assuming customers accept the new terms and keep their volume. Independents are the main problem: 37 of 55 lose money.
 
-## Dashboard (Power BI)
-Report pages by customer, channel and region with slicers, built on the same fact table, to show where profit is lost and which accounts need action.
+**Checks:** I rebuilt the allocation and break-even search in Python; cost totals matched and all 150 break-even sizes agree with a brute-force search.
 
-The workbook and Power BI file were built jointly and are not published here.
+**Run it on another computer:** unzip the data, point each Power Query source at the new `data/` folder (Data › Get Data › Data Source Settings), click *Run cost-to-serve analysis*, then refresh Power BI against the workbook.
 
-**Tools:** Excel (Power Query, VBA, Goal Seek), Power BI (DAX), Python for validation.
+**Tools:** Excel (Power Query, VBA, Goal Seek, XLOOKUP/SUMIFS), Power BI (Power Query, DAX), Python for validation.

@@ -1,0 +1,9 @@
+,count
+none,689136
+missing,10871
+over_capacity,1387
+negative,335
+stuck,31
+duplicates,2073
+raw_rows,692962
+truth_rows,701760

@@ -1,0 +1,6 @@
+CustomerID,CustomerName,Channel,Region,DeliveryZone
+CUS-101,Rivergate Cafes,Independent,East,C
+CUS-102,Northfield Grocers,Grocery,East,A
+CUS-103,Baypoint Delis,Independent,West,B
+CUS-104,Summit Hospitality,Foodservice,West,B
+CUS-105,Crestline Markets,Grocery,Central,A

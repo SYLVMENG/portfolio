@@ -1,0 +1,4 @@
+lot_type,uci_mean,sim_mean,uci_weekday_weekend_ratio,sim_weekday_weekend_ratio,uci_peak_hour,sim_peak_hour,uci_day_to_day_sd,sim_day_to_day_sd
+commuter,0.641,0.647,3.184,3.533,13,13,0.229,0.277
+mixed,0.486,0.439,1.306,1.169,14,14,0.1,0.081
+retail_leisure,0.407,0.391,0.781,0.784,14,14,0.094,0.088

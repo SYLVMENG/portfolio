@@ -1,0 +1,17 @@
+RateType,Key,BandFrom,BandTo,Rate,Unit
+Delivery,Zone A,0,1,42.00,"CAD per drop, banded on pallets"
+Delivery,Zone A,2,4,78.00,"CAD per drop, banded on pallets"
+Delivery,Zone A,5,99,126.00,"CAD per drop, banded on pallets"
+Delivery,Zone B,0,1,58.00,"CAD per drop, banded on pallets"
+Delivery,Zone B,2,4,104.00,"CAD per drop, banded on pallets"
+Delivery,Zone B,5,99,171.00,"CAD per drop, banded on pallets"
+Delivery,Zone C,0,1,74.00,"CAD per drop, banded on pallets"
+Delivery,Zone C,2,4,133.00,"CAD per drop, banded on pallets"
+Delivery,Zone C,5,99,218.00,"CAD per drop, banded on pallets"
+Pick,All,0,24,12.50,"CAD per order, banded on units"
+Pick,All,25,99,21.00,"CAD per order, banded on units"
+Pick,All,100,9999,34.00,"CAD per order, banded on units"
+Service,All,0,9999,1.15,CAD per minute
+Returns,All,0,9,18.00,"CAD per return, banded on units returned"
+Returns,All,10,49,29.00,"CAD per return, banded on units returned"
+Returns,All,50,9999,46.00,"CAD per return, banded on units returned"

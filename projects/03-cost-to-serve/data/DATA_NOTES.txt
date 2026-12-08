@@ -1,0 +1,58 @@
+PROBLEM 8 - COST TO SERVE   EXTENDED DATA v1 (seed 11)
+
+FOLDERS
+  data/        the source files Power Query reads (load these, nothing else)
+  _generator/  the script that built them, the starter extract, and checks
+               (_truth and _reference files are for checking only, never load them into the model)
+
+SOURCE FILES
+  File                 System     Layout                     Date format    Rows    Links to
+  Orders.csv           ERP        CamelCase                  YYYY-MM-DD     23,996  CustomerID
+  Delivery_Events.csv  Transport  headers with spaces        DD/MM/YYYY     17,961  Cust + Drop Date (no order key)
+  Service_Events.csv   Call desk  lowercase_underscores      Mon DD YYYY     2,947  customer_code only
+  Returns_Log.csv      Returns    UPPER_CASE (NEW, ours)     YYYYMMDD        1,156  ORDER_REF (direct)
+  Customer_Master.csv  reference  as given                   -                 150  CustomerID
+  Rate_Cards.csv       reference  as given + 3 Returns rows  -                  16  zone + band
+  Parameters.csv       unchanged
+
+  Every sample row from the starter extract is kept verbatim. Headers, layouts and date formats are unchanged.
+  File names drop the "_Extract" suffix.
+
+VALUES WE SET (copy to Build Notes, then defend or change)
+  Units per pallet         90. Sample rows are consistent with any value from 85 to 94.
+  Pallets on a drop        CEILING(total units on the drop / 90)
+  Drop to order link       Customer + date. 5,017 drops carry 2 or 3 orders (one per product family).
+  Delivery cost driver     share of units on the drop (reference check). Alternative: equal per order.
+  Pick cost                per order, direct from the units band. No apportioning needed.
+  Service cost driver      customer's minutes x 1.15, spread over that customer's orders by order count
+                           (reference check). Not revenue: that would rebuild the margin bias.
+  Returns                  direct to the order via ORDER_REF. New rate rows: 18 / 29 / 46 CAD per return,
+                           banded on units returned (0-9, 10-49, 50+).
+  Refunds                  units returned x the order's price per unit, direct via ORDER_REF (goods written off).
+  Action rule              renegotiate if break-even <= weekly units / deliveries a week (Online 1, others 2);
+                           else move to Online if one weekly Online drop is profitable; else let go.
+  4th channel              Online: low-frequency route (up to 2 days a week, most get about one), low service.
+                           The candidate "move to" channel.
+  Margins                  by channel, minus 2.5 points per doubling of volume (volume pricing).
+                           Blended 17.3%; Sysco FY2025 reported 18.4%.
+  Calendar                 Jan-Dec 2026, Mon-Sat, no deliveries on Ontario statutory holidays.
+  Planted accounts         CUS-106 (Grocery, zone C) and CUS-110 (Foodservice, zone C): large accounts that order
+                           in many split drops. Planted so the data holds a large loss-maker
+                           (Kaplan & Narayanan 2001).
+
+DATA RULE CHECK (final model: all five cost pools, refunds included; matches the workbook)
+  Unprofitable customers                              53 of 150 (35%)
+  Top-quartile GM% but unprofitable                   17
+  Bottom-quartile GM% but profitable                  29
+  Net margin between -5% and +5% (near break-even)    33%
+  Best GM% cut-off at predicting profitability        66% vs 65% by guessing "profitable" for everyone
+  Customers whose profit crosses zero 2+ times        25 (the Goal Seek trap)
+  Actions (Online 1 delivery/week, others 2)          Keep 97, Renegotiate 21, Move to Online 24, Let go 8
+  Break-evens and actions vs the workbook              150 of 150 identical
+  Picking and delivery rates step                     yes (rate card unchanged)
+  Scale                                               150 customers, 4 channels, 3 regions, 23,996 orders,
+                                                      12 months, 4 sources in 4 layouts
+
+RE-RUN
+  python _generator/generate_case8_data.py _generator/starter data 11
+  python _generator/validate_case8_data.py data
