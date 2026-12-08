@@ -15,7 +15,7 @@ Each folder has a write-up of the problem, approach and results with key figures
 | [Leakage-safe model tuning and PCA trade-offs](projects/04-model-tuning-leakage-pca) | How tuning on the test set overstates accuracy; when PCA helps a regression | Python, scikit-learn |
 | [Which discounts earn their keep?](projects/07-omis-discount-pilot) | Unit economics and a volume-loss simulator for a discount-cap pilot (team project) | Tableau, pandas |
 | [Next stop: reliability (TTC subway delays)](projects/08-ttc-subway-delays) | Finding where delays grew behind a network-wide improvement | Tableau, pandas |
-| [Tableau, Power BI or QuickSight?](projects/09-bi-platform-comparison) | Choosing a BI platform, including Microsoft Fabric | Research, Power BI, Tableau, QuickSight |
+| [From a laptop report to a Fabric data platform](projects/09-fabric-data-platform) | Power BI Service, Medallion Lakehouse, data agent and AutoML on Microsoft Fabric | Power BI, Fabric, Power Query, PySpark, AutoML |
 
 Datasets provided under course or company terms are not included. Public datasets are linked from each project.
 
