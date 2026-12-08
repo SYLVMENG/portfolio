@@ -196,7 +196,7 @@ footer{padding-block:24px 40px;color:var(--muted);font-size:13px}
         <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
         <button class="chip" type="button" data-f="python" aria-pressed="false">Python</button>
         <button class="chip" type="button" data-f="sql" aria-pressed="false">SQL</button>
-        <button class="chip" type="button" data-f="excel" aria-pressed="false">Excel &amp; Power BI</button>
+        <button class="chip" type="button" data-f="excel" aria-pressed="false">Excel &amp; BI</button>
         <button class="chip" type="button" data-f="tableau" aria-pressed="false">Tableau</button>
         <button class="chip" type="button" data-f="ml" aria-pressed="false">Modeling</button>
       </div>
@@ -204,9 +204,9 @@ footer{padding-block:24px 40px;color:var(--muted);font-size:13px}
 
     <div class="grid" id="grid">
 
-      <article class="card wide" data-tags="python ml">
+      <article class="card" data-tags="python ml">
         <div class="viz">
-          <svg viewBox="0 0 320 150" role="img" aria-label="One day at a downtown lot: forecast occupancy by hour, with price up 15 percent at the midday peak and down 10 percent in the evening">
+          <svg viewBox="0 0 320 150" preserveAspectRatio="xMidYMid meet" role="img" aria-label="One day at a downtown lot: forecast occupancy by hour, with price up 15 percent at the midday peak and down 10 percent in the evening">
             <text x="0" y="12">one weekday at a commuter lot</text>
             <line x1="0" y1="35.5" x2="320" y2="35.5" stroke="var(--red)" stroke-dasharray="3 3"/>
             <text x="320" y="30" text-anchor="end" style="fill:var(--red)">85% full</text>
@@ -223,7 +223,7 @@ footer{padding-block:24px 40px;color:var(--muted);font-size:13px}
           <h3>Predict the Peak: dynamic pricing for Green P parking</h3>
           <p>Forecast how full 30 Toronto Green P lots will be in every half hour of the next day, priced peaks up and quiet hours down within caps, and built a Streamlit app that shows drivers tomorrow's prices and a cheaper lot nearby.</p>
           <div class="result">Forecast error −30.8% vs naive · 12.5% fewer congested slots · 3-yr ROI 55% (base case)</div>
-          <div class="tags"><span class="tag">Python</span><span class="tag">Gradient boosting</span><span class="tag">Simulation</span><span class="tag">Streamlit</span><span class="tag">Business case</span></div>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Gradient boosting</span><span class="tag">Streamlit</span><span class="tag">Business case</span></div>
           <a class="gh" href="https://github.com/SYLVMENG/portfolio/tree/main/projects/06-green-p-dynamic-pricing" target="_blank" rel="noopener">Code, demo app &amp; report on GitHub ↗</a>
         </div>
       </article>
@@ -273,7 +273,7 @@ footer{padding-block:24px 40px;color:var(--muted);font-size:13px}
         </div>
       </article>
 
-      <article class="card" data-tags="tableau">
+      <article class="card" data-tags="tableau excel">
         <div class="viz">
           <svg viewBox="0 0 320 130" role="img" aria-label="Profit per affected unit for Storage in EMEA: minus $24.40 today, plus $3.17 with a 20 percent discount cap">
             <text x="0" y="12">profit per affected unit, Storage EMEA</text>
@@ -296,7 +296,7 @@ footer{padding-block:24px 40px;color:var(--muted);font-size:13px}
         </div>
       </article>
 
-      <article class="card" data-tags="tableau">
+      <article class="card" data-tags="tableau excel">
         <div class="viz">
           <svg viewBox="0 0 320 130" role="img" aria-label="Change in delay minutes, summer 2026 vs 2025: Line 1 minus 10.7 percent, Line 2 plus 4.9 percent, Line 4 minus 46.9 percent">
             <text x="0" y="12">delay minutes, summer 2026 vs 2025</text>
